@@ -1,0 +1,10 @@
+# Photon entanglement percolation
+
+Mean degree two is the threshold for two banks to recover an extensive number of Bell pairs after losing every vertex phase. Ordinary connectivity alone does not predict this transition.
+
+README.md — result and reproduction command
+science/results.md — Counting orientations after phase loss
+science/analysis.md — From directed cycles to usable entropy
+references/README.md — antecedents and boundaries
+learning/README.md — educational source, worked bridge and 30 milestones
+verification/check.py — finite checks only
