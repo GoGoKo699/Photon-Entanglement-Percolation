@@ -45,3 +45,9 @@ Each row builds on the previous one. The first 11 steps connect the source to th
 | M30 | What establishes the transition? | Combine conversion with the subcritical rank bound. |
 
 [Theorem](../science/results.md) · [From directed cycles to usable entropy](../science/analysis.md) · [Reproduction](../README.md)
+
+## Exact pairs between two leaves
+
+Use [Bartlett, Rudolph and Spekkens (2007), *Reference frames, superselection rules, and quantum information*](https://arxiv.org/pdf/quant-ph/0610030), §§II.B and III.C alongside the existing milestones. Start with a triangle. Group its orientations by relay indegrees, then reverse the unique short path in an isolated record. Explain why a second route can change the count without increasing the smaller mass.
+
+[Work through the argument](../science/leaf-routing.md).

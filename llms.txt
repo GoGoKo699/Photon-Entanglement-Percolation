@@ -8,3 +8,6 @@ science/analysis.md — From directed cycles to usable entropy
 references/README.md — antecedents and boundaries
 learning/README.md — educational source, worked bridge and 30 milestones
 verification/check.py — finite checks only
+
+Exact pairs between two leaves — science/leaf-routing.md
+Optimal success on G(n, 2/n) is Θ(n⁻²ᐟ³). On a triangle the protocol delivers 8/32, although feasible records weigh 10/32.
