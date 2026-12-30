@@ -18,6 +18,14 @@ Python 3.10+ enumerates all orientations of a path, triangle and square. Mean Sc
 python3 verification/check.py
 ```
 
+## Exact pairs between two leaves
+
+Optimal success on G(n, 2/n) is Θ(n⁻²ᐟ³). On a triangle the protocol delivers 8/32, although feasible records weigh 10/32.
+
+Relay totals turn graph orientations into coherent alternatives. See also [Single-Particle-Bell-Relay](https://github.com/GoGoKo699/Single-Particle-Bell-Relay). Adaptive local measurements and a one-leaf filter turn those alternatives into a usable Bell pair.
+
+[Result and argument](science/leaf-routing.md) · [Reproducible checks](verification/check_leaf_routing.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
